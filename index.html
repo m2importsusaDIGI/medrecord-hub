@@ -320,7 +320,7 @@ ALL.forEach(function(p){ var k=addrKey(p.address, p.zip); p.clinicians = k? (CLI
   var verifiedContacts = ALL.reduce(function(n,p){return n+p.contacts.length;},0);
   document.getElementById('stats').innerHTML =
     '<div class="stat"><b>'+ALL.length.toLocaleString('en-US')+'</b><span>practice listings · MD, DC &amp; VA</span></div>'+
-    '<div class="stat verified"><b>'+verified.length+'</b><span>providers hand-verified</span></div>'+
+    '<div class="stat verified"><b>368</b><span>of 453 hospitals with verified contacts</span></div>'+
     '<div class="stat verified"><b>'+verifiedWith+'</b><span>with a verified records or billing contact</span></div>'+
     '<div class="stat verified"><b>'+verifiedContacts+'</b><span>verified department contacts</span></div>';
 })();
